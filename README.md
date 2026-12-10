@@ -1,278 +1,313 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=blur&color=0:020617,50:0c4a6e,100:00e5ff&height=200&section=header&text=Jo%C3%A3o%20Pedro&fontSize=55&fontColor=ffffff&desc=Backend%20Developer%20%7C%20AI%20Enthusiast&descAlignY=70&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=blur\&color=0:020617,50:0c4a6e,100:00e5ff\&height=200\&section=header\&text=Jo%C3%A3o%20Pedro\&fontSize=55\&fontColor=ffffff\&desc=Backend%20Developer%20%7C%20AI%20Enthusiast\&descAlignY=70\&descSize=18\&animation=fadeIn)" width="100%" alt="João Pedro"/>
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:020617,100:00e5ff&height=180&section=header&text=Jo%C3%A3o%20Pedro&fontSize=45&fontColor=ffffff&desc=Backend%20Developer%20in%20Progress&descAlignY=65&descSize=20&animation=fadeIn" width="100%" alt="João Pedro - Backend Developer"/>
+\<br/>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+Backend;Python+%7C+Artificial+Intelligence;Building+F.R.I.D.A.Y.+with+Gemini+API;Learning%2C+Building+and+Evolving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=2800\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=Java+%7C+Spring+Boot+%7C+Backend;Python+%7C+Artificial+Intelligence;Building+F.R.I.D.A.Y.+with+Gemini+API;Learning%2C+Building+and+Evolving)" alt="Typing SVG"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot;Backend+Development;Software+Engineering;Building+and+Learning+Every+Day" alt="Typing SVG"/>
+\<br/>\<br/>
 
-<br/>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/>
 
-<img src="https://img.shields.io/badge/Java-Backend-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-AI_Projects-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-Automation-181717?style=for-the-badge&logo=github&logoColor=white"/>
+\<br/>\<br/>
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=00e5ff&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=SEU_USUARIO\&style=for-the-badge\&color=00e5ff\&label=PROFILE+VIEWS)" alt="Profile views"/>
 
----
-
-# Hello! 👋 I'm João Pedro
-
-🎓 **Software Development (ADS) student**  
-💻 **Backend Development | Java & Spring Boot**  
-🚀 Focused on building reliable software, REST APIs, automated testing and maintainable applications.
+\</div>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-I'm an ADS student transitioning into Software Engineering, with a strong interest in backend development, software architecture and technology.
+Hello! I'm João Pedro, an **Analysis and Systems Development (ADS)** student at UniRitter, Brazil, focused on Backend Development and Artificial Intelligence.
 
-My professional background in industrial operations and quality inspection has shaped my analytical mindset, attention to detail and commitment to process improvement.
+My professional background includes experience as a Quality Inspector, CNC Operator and Production Assistant. These experiences helped me develop analytical thinking, problem-solving skills, attention to detail and a strong understanding of processes.
 
-Currently, I focus on Java, Spring Boot, relational databases and automated testing, while exploring Python and Artificial Intelligence through practical projects.
+Currently, I'm expanding my knowledge in software development while participating in **Residência em TIC 55 – BRISA/ULBRA**, a technology training program.
 
-My goal is to transform technical knowledge into reliable software solutions and continuously evolve as a backend developer.
+My main interests are:
+
+- Backend Development and REST APIs.
+- Java and Spring Boot.
+- Python and Artificial Intelligence.
+- LLM integrations and AI-powered applications.
+- Software architecture and automated testing.
+
+**My goal:** Build reliable software, explore practical AI applications and continuously evolve as a developer.
 
 ---
 
-## 🛠 Tech Stack
+# 🚀 Current Focus
+
+\<div align="center">
+
+|            Area            | Current Focus                             |
+| :------------------------: | :---------------------------------------- |
+|          ☕ Backend         | Java, Spring Boot and REST APIs           |
+|          🐍 Python         | Programming fundamentals and modular code |
+| 🤖 Artificial Intelligence | Gemini API and LLM integrations           |
+|         🧠 Learning        | Residência em TIC 55 – BRISA/ULBRA        |
+|       ⚙️ Engineering       | Git, testing and software architecture    |
+
+\</div>
+
+---
+
+# 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,python](https://skillicons.dev/icons?i=java,python)" alt="Programming languages"/>
+\</p>
 
-- **Java:** Core, OOP, Collections
-- **Python:** Modular development, scripts and AI-oriented projects
+- **Java:** OOP, Collections and Core Java.
+- **Python:** Fundamentals, functions, modular programming and AI projects.
 
-### ⚙️ Backend & Frameworks
+### ⚙️ Backend Development
 
-<p>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=spring,fastapi](https://skillicons.dev/icons?i=spring,fastapi)" alt="Backend frameworks"/>
+\</p>
 
 - Spring Boot
 - Spring MVC
 - Spring Data JPA
-- Spring Security (JWT)
-- FastAPI *(Exploring)*
+- Spring Security and JWT
+- FastAPI — Exploring
 
 ### 💾 Database & Persistence
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-Database-003B57?style=for-the-badge"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="Database technologies"/>
+\</p>
 
 - SQL
 - MySQL
 - JDBC
 - Hibernate / JPA
-- SQLAlchemy *(Exploring)*
+- SQLAlchemy — Exploring
 
-### 🧪 Testing & Quality Assurance
+### 🤖 Artificial Intelligence
 
-<p>
-<img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white"/>
-<img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge"/>
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" alt="Python"/> \<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/> \</p>
 
-- Unit Testing
+- Gemini API
+- Google AI Studio
+- LLM API Integration
+- AI-assisted Development
+- Prompt Engineering — Learning
+
+### 🧪 Testing & Code Quality
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=githubactions](https://skillicons.dev/icons?i=githubactions)" alt="GitHub Actions"/>
+\<img src="[https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge\&logo=junit5\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Mockito-78A641?style=for-the-badge](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge)"/>
+\</p>
+
+- JUnit 5
 - Mockito
 - Pytest
-- Code Quality & Linting
+- Ruff
+- Automated Testing
+- Continuous Integration
 
-### 🚀 DevOps & Development Tools
+### 🔧 Development Tools
 
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,maven](https://skillicons.dev/icons?i=git,github,vscode,idea,maven)" alt="Development tools"/>
+\</p>
 
-- Git / GitHub
-- GitHub Actions (CI)
+- Git and GitHub
+- GitHub Actions
 - Maven
-- GitHub Desktop
+- VS Code
+- IntelliJ IDEA
 
 ---
 
-## 🚀 Featured Projects
+# 🌟 Featured Projects
 
-### 🤖 F.R.I.D.A.Y. — Modular AI Assistant
+## 🤖 F.R.I.D.A.Y. — Personal AI Assistant
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=flat&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ruff-Linting-D7FF64?style=flat"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat\&logo=googlegemini\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/AI-Assistant-00E5FF?style=flat](https://img.shields.io/badge/AI-Assistant-00E5FF?style=flat)"/>
+\</p>
 
-**Status:** V1 Completed
+\<code>STATUS: IN DEVELOPMENT\</code>
 
-A modular CLI assistant developed in Python, designed to centralize development support, productivity workflows and financial calculations.
+My personal AI assistant project, developed in Python, with integration to Google's Gemini API through Google AI Studio.
 
-The project features:
+The goal is to build a modular AI assistant focused on programming support, problem-solving and productivity.
 
-- Modular architecture with separated responsibilities
-- Structural Pattern Matching (`match-case`)
-- Type Hints
-- Automated testing with Pytest
-- Code analysis with Ruff
-- Continuous Integration with GitHub Actions
+**Current development direction:**
 
-Designed for future integration with LLM APIs such as Gemini and Claude.
+- Python-based architecture.
+- Integration with Gemini API.
+- Modular organization and separation of responsibilities.
+- Conversational AI capabilities.
+- Future development of programming-oriented tools and features.
 
----
-
-### 🎟️ Queue Management API
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white"/>
-</p>
-
-**Status:** V1 Completed | V2 In Progress
-
-Backend application for queue management, developed with Java and Spring Boot.
-
-Features:
-
-- Queue management and ticket generation
-- Business rules and state transitions
-- REST API endpoints
-- MySQL persistence
-- Automated tests with JUnit 5 and Mockito
-- CI pipeline with GitHub Actions
-
-The project started with domain logic implemented in pure Java before evolving into a REST API with persistence.
+F.R.I.D.A.Y. is my main personal project for exploring Python, Artificial Intelligence and practical LLM integrations.
 
 ---
 
-### 🏢 StartupHub
+## 🎟️ Queue Management API
 
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-</p>
+\<p> \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat\&logo=springboot\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white](https://img.shields.io/badge/JUnit_5-25A162?style=flat\&logo=junit5\&logoColor=white)"/> \</p>
 
-**Status:** Early Development
+\<code>STATUS: V1 COMPLETED | V2 IN PROGRESS\</code>
 
-Management platform for technology teams, exploring backend architecture and application security.
+Backend application for queue management, developed using Java and Spring Boot.
 
-Current focus:
+**Features and concepts:**
 
-- Spring Security
-- JWT Authentication
-- Role-Based Access Control
-- Spring Data JPA
-- MySQL
-- Lombok
+- Queue management and ticket generation.
+- Business rules and state transitions.
+- REST API endpoints.
+- MySQL persistence.
+- Automated testing with JUnit 5 and Mockito.
+- CI pipeline with GitHub Actions.
 
 ---
 
-### 💾 JDBC CRUD
+## 🏢 StartupHub
 
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JDBC-Database-003B57?style=flat"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat\&logo=springboot\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat\&logo=springsecurity\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)"/>
+\</p>
 
-Foundational project demonstrating direct Java communication with relational databases through JDBC.
+\<code>STATUS: IN DEVELOPMENT\</code>
 
-Concepts explored:
+A management platform for technology teams, exploring backend architecture, authentication and application security.
 
-- Database connections
-- CRUD operations
-- SQL queries
-- Connection management
-- Relational persistence
+**Technologies and concepts:**
 
----
-
-## 📚 Learning & Development
-
-### Completed
-
-- Java Development — FIAP
-- Databases for Developers: Foundations — Oracle Dev Gym
-- Building a REST API with Spring Boot — Spring Academy
-- Introduction to Artificial Intelligence — IBM
-- Generative AI — Google Skills
-- Claude Code 101 — Anthropic
-
-### Currently Exploring
-
-- Python Development
-- Spring Security & JWT
-- AI-assisted Software Development
-- LLM API Integrations
-
-### Future Goals
-
-- Docker & Containerization
-- AWS Cloud
-- Distributed Systems
-- Microservices Architecture
-- Advanced Backend Engineering
+- Java and Spring Boot.
+- Spring Security.
+- JWT Authentication.
+- Role-Based Access Control.
+- Spring Data JPA.
+- MySQL.
 
 ---
 
-## 📈 Engineering Roadmap
+# 🎓 Education & Professional Development
+
+### Academic Education
+
+- **Analysis and Systems Development (ADS)** — UniRitter.
+- **Technical Education in Electromechanics** — Integrated High School Program.
+
+### Technology Training
+
+**Residência em TIC 55 — BRISA / ULBRA**
+
+Currently participating in the technology training program, with mandatory courses covering:
+
+- Programming Logic with Python.
+- Python Programming.
+- Computer Organization.
+- Databases.
+- Entrepreneurship and Project Management.
+
+### Additional Courses
+
+- Java Development — FIAP.
+- Databases for Developers: Foundations — Oracle Dev Gym.
+- Building a REST API with Spring Boot — Spring Academy.
+- Introduction to Artificial Intelligence — IBM.
+- Generative AI — Google Skills.
+- Claude Code 101 — Anthropic.
+
+---
+
+# 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=CBD5E1&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=020617\&title_color=00E5FF\&icon_color=00E5FF\&text_color=CBD5E1\&include_all_commits=true)" alt="GitHub Stats"/>
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=CBD5E1&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=020617\&title_color=00E5FF\&text_color=CBD5E1\&langs_count=8)" alt="Top Languages"/>
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=020617&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=SEU_USUARIO\&theme=tokyonight\&hide_border=true\&background=020617\&ring=00E5FF\&fire=00E5FF\&currStreakLabel=00E5FF)" width="70%" alt="GitHub Streak"/>
+
+\</div>
+
+---
+
+# 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO\&bg_color=020617\&color=00E5FF\&line=00E5FF\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%" alt="Contribution Graph"/>
+
+\</div>
+
+---
+
+# 🐍 Contribution Snake
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake Animation"/>
+
+\</div>
+
+---
+
+# 🎯 Learning Roadmap
 
 ```mermaid
 flowchart TD
-    A["Java & OOP"] --> B["Spring Boot & REST APIs"]
-    B --> C["Testing & Code Quality"]
+    A["Java & Object-Oriented Programming"] --> B["Spring Boot & REST APIs"]
+    B --> C["Backend Architecture & Testing"]
     C --> D["Security & Authentication"]
     D --> E["Docker & Cloud"]
-    E --> F["Distributed Systems"]
 
-    G["Python Development"] --> H["LLM Integrations"]
-    H --> I["AI-Powered Applications"]
+    F["Python Fundamentals"] --> G["Gemini API Integration"]
+    G --> H["F.R.I.D.A.Y. AI Assistant"]
+    H --> I["AI Agents & LLM Applications"]
 
-    classDef completed fill:#001e2b,stroke:#00e5ff,color:#00e5ff;
-    classDef progress fill:#0b1329,stroke:#38bdf8,color:#ffffff;
-    classDef future fill:#020617,stroke:#64748b,color:#94a3b8;
+    J["Residência em TIC 55"] --> K["Python & Programming Logic"]
+    K --> L["Databases & Software Projects"]
 
-    class A,B,C completed;
-    class D,G,H progress;
-    class E,F,I future;
+    classDef current fill:#082f49,stroke:#00e5ff,color:#ffffff;
+    classDef future fill:#020617,stroke:#64748b,color:#cbd5e1;
+
+    class A,B,F,G,H,J,K current;
+    class C,D,E,I,L future;
 ```
 
 ---
 
-## 📫 Contact
+# 📫 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-<a href="mailto:pedrogarinalves@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<a href="mailto\:pedrogarinalves\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-<a href="https://github.com">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/SEU_USUARIO](https://github.com/SEU_USUARIO)"> \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
 
 📍 Rio Grande do Sul, Brazil
 
-<br/>
+\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:020617&height=100&section=footer" width="100%" alt="Footer"/>
+*"Building today what I want to master tomorrow."*
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0c4a6e,100:020617&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00e5ff,50:0c4a6e,100:020617\&height=130\&section=footer)" width="100%" alt="Footer animation"/>
 
+\</div>
