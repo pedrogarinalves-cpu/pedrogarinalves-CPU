@@ -173,7 +173,7 @@ A management platform for technology teams, exploring backend architecture, auth
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pedrogarinalves-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=CBD5E1&include_all_commits=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=pedrogarinalves-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=CBD5E1&include_all_commits=true" alt="GitHub statistics"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogarinalves-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=CBD5E1&langs_count=8" alt="Most used programming languages"/>
 
@@ -189,7 +189,7 @@ A management platform for technology teams, exploring backend architecture, auth
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pedrogarinalves-cpu&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<img src="https://gitshine.com/graph?username=pedrogarinalves-cpu&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
