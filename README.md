@@ -174,7 +174,7 @@ A management platform for technology teams, exploring backend architecture, auth
 <div align="center">
 
 <a href="https://gitshine.com/stats/pedrogarinalves-cpu">
-  <img src="https://gitshine.com/card/pedrogarinalves-cpu?theme=night" width="100%" alt="GitHub contributions, streaks, stars and top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=pedrogarinalves-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=CBD5E1&include_all_commits=true" width="100%" alt="GitHub contributions, streaks, stars and top languages"/>
 </a>
 
 </div>
@@ -184,7 +184,7 @@ A management platform for technology teams, exploring backend architecture, auth
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pedrogarinalves-cpu&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pedrogarinalves-cpu&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
