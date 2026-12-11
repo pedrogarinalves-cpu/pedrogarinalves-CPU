@@ -173,23 +173,18 @@ A management platform for technology teams, exploring backend architecture, auth
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=pedrogarinalves-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=CBD5E1&include_all_commits=true" alt="GitHub statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogarinalves-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=CBD5E1&langs_count=8" alt="Most used programming languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=pedrogarinalves-cpu&theme=tokyonight&hide_border=true&background=020617&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" width="70%" alt="GitHub contribution streak"/>
+<a href="https://gitshine.com/stats/pedrogarinalves-cpu">
+  <img src="https://gitshine.com/card/pedrogarinalves-cpu?theme=night" width="100%" alt="GitHub contributions, streaks, stars and top languages"/>
+</a>
 
 </div>
-
 ---
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://gitshine.com/graph?username=pedrogarinalves-cpu&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pedrogarinalves-cpu&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
